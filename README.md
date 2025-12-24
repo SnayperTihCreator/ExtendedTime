@@ -3,6 +3,10 @@
 # Extended Time
 ### Real-Time Day Cycles & Advanced Time Control
 
+<!-- MCreaHub Card -->
+[![MCreaHub](https://img.shields.io/badge/Project_Setup-MCreaHub-blue?style=for-the-badge)](https://mcreahub.pages.dev/)
+<br>
+
 [![NeoForge](https://img.shields.io/badge/NeoForge-1.20+--1.21+-orange?style=for-the-badge)](https://neoforged.net/)
 [![Fabric](https://img.shields.io/badge/Fabric-Available-white?style=for-the-badge&logo=fabric)](https://fabricmc.net/)
 [![Forge](https://img.shields.io/badge/Forge-Available-red?style=for-the-badge)](https://files.minecraftforge.net/)
@@ -97,8 +101,3 @@ The configuration is saved automatically to `config/extended_time.json`. You can
   "day_duration_minutes": 1440.0
 }
 ```
-
-<div align="center">
-  <br>
-  <p>A huge thank you to <strong><a href="https://mcreahub.pages.dev/">MCreaHub</a></strong> for facilitating the project setup.</p>
-</div>
