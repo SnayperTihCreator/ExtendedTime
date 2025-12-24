@@ -1,0 +1,77 @@
+{
+  "mod_elements": [
+    {
+      "name": "ExtendedTime",
+      "type": "command",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "extended_time",
+      "metadata": {
+        "files": [
+          "src/main/java/oas/work/extended_time/command/ExtendedTimeCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "TimeConfig",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "time_config",
+      "metadata": {
+        "files": [
+          "src/main/java/oas/work/extended_time/TimeConfig.java"
+        ]
+      }
+    },
+    {
+      "name": "TimeManager",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "time_manager",
+      "metadata": {
+        "files": [
+          "src/main/java/oas/work/extended_time/TimeManager.java"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {}
+  },
+  "metadata": {
+    "files": [
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/oas/work/extended_time/ExtendedTimeMod.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "extended_time",
+    "modName": "Extended Time",
+    "version": "1.0.0",
+    "description": "This mod allows you to customize the exact duration of the day-night cycle via a simple command, enabling real-time gameplay (24h) or any speed you desire.",
+    "author": "Dreyka Oas",
+    "websiteURL": "https://modrinth.com/mod/extendedtime",
+    "license": "MIT License",
+    "serverSideOnly": true,
+    "modPicture": "logo",
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-1.21.1",
+    "credits": "Made with MCreaHub Optimized for high-performance servers.",
+    "modElementsPackage": "oas.work.extended_time"
+  },
+  "mcreatorVersion": 202500345720
+}

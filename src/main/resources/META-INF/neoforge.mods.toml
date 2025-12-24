@@ -1,0 +1,41 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT License"
+
+[[mods]]
+modId="extended_time"
+version="1.0.0"
+displayName="Extended Time"
+displayURL="https://modrinth.com/mod/extendedtime"
+logoFile="logo.png"
+credits="Made with MCreaHub Optimized for high-performance servers."
+authors="Dreyka Oas"
+description="This mod allows you to customize the exact duration of the day-night cycle via a simple command, enabling real-time gameplay (24h) or any speed you desire."
+displayTest="IGNORE_SERVER_VERSION"
+
+# Start of user code block mod configuration
+# End of user code block mod configuration
+
+
+# Start of user code block custom mixins
+# End of user code block custom mixins
+
+[[dependencies.extended_time]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.190,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.extended_time]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="AFTER"
+    side="BOTH"
+
+
+
+
+# Start of user code block dependencies configuration
+# End of user code block dependencies configuration
